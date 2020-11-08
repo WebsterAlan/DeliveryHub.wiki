@@ -14,5 +14,9 @@ Banco de Dados BDPizzaria
 - Entidade Login
 - Entidade Cadastro
 - Entidade Ofertas
+- Entidade Promocoes
+- Entidade Filial
+- Entidade Pagamento
+- Entidade Perfil
 
 
